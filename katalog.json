@@ -1,0 +1,26 @@
+{
+  "albums": [],
+  "tracks": [
+    {
+      "id": "contoh-01-pagi-cerah.mp3",
+      "title": "contoh_01_pagi_cerah",
+      "artist": "",
+      "url": "https://hanymoonxxx-dev.github.io/musik/lagu/contoh-01-pagi-cerah.mp3",
+      "duration": 32
+    },
+    {
+      "id": "contoh-02-senja-santai.mp3",
+      "title": "contoh_02_senja_santai",
+      "artist": "",
+      "url": "https://hanymoonxxx-dev.github.io/musik/lagu/contoh-02-senja-santai.mp3",
+      "duration": 32
+    },
+    {
+      "id": "contoh-03-malam-tenang.mp3",
+      "title": "contoh_03_malam_tenang",
+      "artist": "",
+      "url": "https://hanymoonxxx-dev.github.io/musik/lagu/contoh-03-malam-tenang.mp3",
+      "duration": 32
+    }
+  ]
+}
